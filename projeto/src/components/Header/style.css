@@ -1,0 +1,13 @@
+/* projeto\src\assets\components\Header\style.css */
+
+.header-container {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    text-align: center;
+    font-family: "italic", bold, monospace;
+    font-size: 40px;
+    width: 100%;
+    top: 0;
+}

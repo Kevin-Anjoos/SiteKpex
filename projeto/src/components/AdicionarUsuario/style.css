@@ -1,0 +1,43 @@
+/* projeto\src\components\AdicionarUsuario\style.css */
+
+.Container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font: 1em italic;
+    border-color:royalblue;
+
+}
+.central{
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.Container input{
+    display: block;
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+    border-color: royalblue;
+    border-radius: 8px;
+    
+}
+
+.Container button{
+    border-color: royalblue;
+    border-radius: 8px;
+    padding: 0.8rem 1.2rem;
+    background: linear-gradient(to right, white, gra);
+    color: black;
+    transition: 0.50s;
+    
+
+}
